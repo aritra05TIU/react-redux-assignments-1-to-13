@@ -1,0 +1,6 @@
+{
+  "blogs": [
+    { "id": 1, "title": "Small interfaces, big clarity", "content": "A good interface helps people focus on the next useful step." },
+    { "id": 2, "title": "Learning in public", "content": "Build a small thing, write down what surprised you, and keep going." }
+  ]
+}
